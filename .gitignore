@@ -1,0 +1,18 @@
+# Virtual Environment
+venv/
+threat_detection_venv/
+env/
+.venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
